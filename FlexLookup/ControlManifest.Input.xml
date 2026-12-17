@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="KV" constructor="FlexLookup" version="1.0.25" display-name-key="ControlName" description-key="ControlDescription" control-type="standard">
+    <type-group name="values"><type>Lookup.Simple</type><type>OptionSet</type><type>MultiSelectOptionSet</type><type>TwoOptions</type><type>SingleLine.Text</type><type>SingleLine.Email</type><type>SingleLine.Phone</type><type>SingleLine.URL</type><type>SingleLine.Ticker</type><type>SingleLine.TextArea</type><type>Multiple</type><type>Whole.None</type><type>Decimal</type><type>FP</type><type>Currency</type><type>DateAndTime.DateOnly</type><type>DateAndTime.DateAndTime</type></type-group>
+    <type-group name="text"><type>SingleLine.Text</type><type>SingleLine.TextArea</type><type>Multiple</type></type-group>
+    <property name="lookup1" display-name-key="lookup1_Name" description-key="lookup1_Desc" of-type="Lookup.Simple" usage="bound" required="true" />
+    <property name="lookup2" display-name-key="lookup2_Name" description-key="lookup2_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup3" display-name-key="lookup3_Name" description-key="lookup3_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup4" display-name-key="lookup4_Name" description-key="lookup4_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup5" display-name-key="lookup5_Name" description-key="lookup5_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup6" display-name-key="lookup6_Name" description-key="lookup6_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup7" display-name-key="lookup7_Name" description-key="lookup7_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup8" display-name-key="lookup8_Name" description-key="lookup8_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup9" display-name-key="lookup9_Name" description-key="lookup9_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup10" display-name-key="lookup10_Name" description-key="lookup10_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup11" display-name-key="lookup11_Name" description-key="lookup11_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup12" display-name-key="lookup12_Name" description-key="lookup12_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup13" display-name-key="lookup13_Name" description-key="lookup13_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup14" display-name-key="lookup14_Name" description-key="lookup14_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup15" display-name-key="lookup15_Name" description-key="lookup15_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup16" display-name-key="lookup16_Name" description-key="lookup16_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup17" display-name-key="lookup17_Name" description-key="lookup17_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup18" display-name-key="lookup18_Name" description-key="lookup18_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup19" display-name-key="lookup19_Name" description-key="lookup19_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="lookup20" display-name-key="lookup20_Name" description-key="lookup20_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="displayMode" display-name-key="displayMode_Name" description-key="displayMode_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Lookup" display-name-key="displayMode_Lookup">0</value>
+      <value name="Dropdown" display-name-key="displayMode_Dropdown">1</value>
+      <value name="Radio" display-name-key="displayMode_Radio">2</value>
+      <value name="Buttons" display-name-key="displayMode_Buttons">3</value>
+    </property>
+    <property name="maxSelections" display-name-key="maxSelections_Name" description-key="maxSelections_Desc" of-type="Whole.None" usage="input" required="false" />
+    <property name="hiddenColumns" display-name-key="hiddenColumns_Name" description-key="hiddenColumns_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Fill" display-name-key="hiddenColumns_Fill">0</value>
+      <value name="Skip" display-name-key="hiddenColumns_Skip">1</value>
+    </property>
+    <property name="chipColumns" display-name-key="chipColumns_Name" description-key="chipColumns_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="chipFormat" display-name-key="chipFormat_Name" description-key="chipFormat_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Separator" display-name-key="chipFormat_Separator">0</value>
+      <value name="Brackets" display-name-key="chipFormat_Brackets">1</value>
+    </property>
+    <property name="separator" display-name-key="separator_Name" description-key="separator_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="summary" display-name-key="summary_Name" description-key="summary_Desc" of-type-group="text" usage="bound" required="false" />
+    <property name="rowColumns" display-name-key="rowColumns_Name" description-key="rowColumns_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="moreChips" display-name-key="moreChips_Name" description-key="moreChips_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="On" display-name-key="moreChips_On">0</value>
+      <value name="Off" display-name-key="moreChips_Off">1</value>
+    </property>
+    <property name="checkboxes" display-name-key="checkboxes_Name" description-key="checkboxes_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Off" display-name-key="checkboxes_Off">0</value>
+      <value name="On" display-name-key="checkboxes_On">1</value>
+    </property>
+    <property name="searchRow" display-name-key="searchRow_Name" description-key="searchRow_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Always" display-name-key="searchRow_Always">0</value>
+      <value name="OnHover" display-name-key="searchRow_OnHover">1</value>
+      <value name="OnClick" display-name-key="searchRow_OnClick">2</value>
+    </property>
+    <property name="searchIcon" display-name-key="searchIcon_Name" description-key="searchIcon_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="WithSearchRow" display-name-key="searchIcon_WithSearchRow">0</value>
+      <value name="BottomCorner" display-name-key="searchIcon_BottomCorner">1</value>
+    </property>
+    <property name="openOnClick" display-name-key="openOnClick_Name" description-key="openOnClick_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Off" display-name-key="openOnClick_Off">0</value>
+      <value name="On" display-name-key="openOnClick_On">1</value>
+    </property>
+    <property name="recentRecords" display-name-key="recentRecords_Name" description-key="recentRecords_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Show" display-name-key="recentRecords_Show">0</value>
+      <value name="Hide" display-name-key="recentRecords_Hide">1</value>
+    </property>
+    <property name="listHeader" display-name-key="listHeader_Name" description-key="listHeader_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="placeholder" display-name-key="placeholder_Name" description-key="placeholder_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="searchFrom" display-name-key="searchFrom_Name" description-key="searchFrom_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Default" display-name-key="searchFrom_Default">0</value>
+      <value name="One" display-name-key="searchFrom_One">1</value>
+      <value name="Two" display-name-key="searchFrom_Two">2</value>
+      <value name="Three" display-name-key="searchFrom_Three">3</value>
+    </property>
+    <property name="searchDelay" display-name-key="searchDelay_Name" description-key="searchDelay_Desc" of-type="Whole.None" usage="input" required="false" />
+    <property name="viewId" display-name-key="viewId_Name" description-key="viewId_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="fetchXml" display-name-key="fetchXml_Name" description-key="fetchXml_Desc" of-type="Multiple" usage="input" required="false" />
+    <property name="searchColumns" display-name-key="searchColumns_Name" description-key="searchColumns_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="match" display-name-key="match_Name" description-key="match_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="BeginsWith" display-name-key="match_BeginsWith">0</value>
+      <value name="AllWords" display-name-key="match_AllWords">1</value>
+      <value name="Contains" display-name-key="match_Contains">2</value>
+    </property>
+    <property name="filterField" display-name-key="filterField_Name" description-key="filterField_Desc" of-type="Lookup.Simple" usage="bound" required="false" />
+    <property name="filterColumn" display-name-key="filterColumn_Name" description-key="filterColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="filterChange" display-name-key="filterChange_Name" description-key="filterChange_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Keep" display-name-key="filterChange_Keep">0</value>
+      <value name="Clear" display-name-key="filterChange_Clear">1</value>
+    </property>
+    <property name="filterEmpty" display-name-key="filterEmpty_Name" description-key="filterEmpty_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="ShowAll" display-name-key="filterEmpty_ShowAll">0</value>
+      <value name="ShowNone" display-name-key="filterEmpty_ShowNone">1</value>
+    </property>
+    <property name="filterValue1" display-name-key="filterValue1_Name" description-key="filterValue1_Desc" of-type-group="values" usage="bound" required="false" />
+    <property name="filterValue2" display-name-key="filterValue2_Name" description-key="filterValue2_Desc" of-type-group="values" usage="bound" required="false" />
+    <property name="filterValue3" display-name-key="filterValue3_Name" description-key="filterValue3_Desc" of-type-group="values" usage="bound" required="false" />
+    <property name="extraFilter" display-name-key="extraFilter_Name" description-key="extraFilter_Desc" of-type-group="text" usage="bound" required="false" />
+    <property name="newButton" display-name-key="newButton_Name" description-key="newButton_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Default" display-name-key="newButton_Default">0</value>
+      <value name="Dialog" display-name-key="newButton_Dialog">1</value>
+      <value name="QuickCreate" display-name-key="newButton_QuickCreate">2</value>
+      <value name="NewWindow" display-name-key="newButton_NewWindow">3</value>
+      <value name="Hide" display-name-key="newButton_Hide">4</value>
+      <value name="NoStrip" display-name-key="newButton_NoStrip">5</value>
+    </property>
+    <property name="advancedLookup" display-name-key="advancedLookup_Name" description-key="advancedLookup_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Show" display-name-key="advancedLookup_Show">0</value>
+      <value name="Hide" display-name-key="advancedLookup_Hide">1</value>
+      <value name="Filtered" display-name-key="advancedLookup_Filtered">2</value>
+    </property>
+    <property name="chipClick" display-name-key="chipClick_Name" description-key="chipClick_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="SameWindow" display-name-key="chipClick_SameWindow">0</value>
+      <value name="NewWindow" display-name-key="chipClick_NewWindow">1</value>
+      <value name="Dialog" display-name-key="chipClick_Dialog">2</value>
+      <value name="Off" display-name-key="chipClick_Off">3</value>
+    </property>
+    <property name="showIcon" display-name-key="showIcon_Name" description-key="showIcon_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Show" display-name-key="showIcon_Show">0</value>
+      <value name="Hide" display-name-key="showIcon_Hide">1</value>
+    </property>
+    <property name="layout" display-name-key="layout_Name" description-key="layout_Desc" of-type="Enum" usage="input" required="false" default-value="0">
+      <value name="Default" display-name-key="layout_Default">0</value>
+      <value name="Vertical" display-name-key="layout_Vertical">1</value>
+      <value name="Horizontal" display-name-key="layout_Horizontal">2</value>
+    </property>
+    <property name="optionLimit" display-name-key="optionLimit_Name" description-key="optionLimit_Desc" of-type="Whole.None" usage="input" required="false" />
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/flexlookup.css" order="1" />
+      <resx path="strings/FlexLookup.1033.resx" version="1.0.25" />
+      <resx path="strings/FlexLookup.1036.resx" version="1.0.25" />
+    </resources>
+    <feature-usage>
+      <uses-feature name="Utility" required="true" />
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>

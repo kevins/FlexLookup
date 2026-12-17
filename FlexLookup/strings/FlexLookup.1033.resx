@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlName" xml:space="preserve">
+    <value>FlexLookup</value>
+  </data>
+  <data name="ControlDescription" xml:space="preserve">
+    <value>A lookup that can hold several records across up to 20 lookup columns, shown as a lookup, dropdown, radio buttons or buttons.</value>
+  </data>
+  <data name="lookup1_Name" xml:space="preserve">
+    <value>Lookup 1</value>
+  </data>
+  <data name="lookup1_Desc" xml:space="preserve">
+    <value>Lookup column that holds the first selection. The control replaces this field.</value>
+  </data>
+  <data name="lookup2_Name" xml:space="preserve">
+    <value>Lookup 2</value>
+  </data>
+  <data name="lookup2_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 2. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup3_Name" xml:space="preserve">
+    <value>Lookup 3</value>
+  </data>
+  <data name="lookup3_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 3. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup4_Name" xml:space="preserve">
+    <value>Lookup 4</value>
+  </data>
+  <data name="lookup4_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 4. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup5_Name" xml:space="preserve">
+    <value>Lookup 5</value>
+  </data>
+  <data name="lookup5_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 5. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup6_Name" xml:space="preserve">
+    <value>Lookup 6</value>
+  </data>
+  <data name="lookup6_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 6. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup7_Name" xml:space="preserve">
+    <value>Lookup 7</value>
+  </data>
+  <data name="lookup7_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 7. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup8_Name" xml:space="preserve">
+    <value>Lookup 8</value>
+  </data>
+  <data name="lookup8_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 8. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup9_Name" xml:space="preserve">
+    <value>Lookup 9</value>
+  </data>
+  <data name="lookup9_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 9. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup10_Name" xml:space="preserve">
+    <value>Lookup 10</value>
+  </data>
+  <data name="lookup10_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 10. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup11_Name" xml:space="preserve">
+    <value>Lookup 11</value>
+  </data>
+  <data name="lookup11_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 11. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup12_Name" xml:space="preserve">
+    <value>Lookup 12</value>
+  </data>
+  <data name="lookup12_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 12. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup13_Name" xml:space="preserve">
+    <value>Lookup 13</value>
+  </data>
+  <data name="lookup13_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 13. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup14_Name" xml:space="preserve">
+    <value>Lookup 14</value>
+  </data>
+  <data name="lookup14_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 14. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup15_Name" xml:space="preserve">
+    <value>Lookup 15</value>
+  </data>
+  <data name="lookup15_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 15. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup16_Name" xml:space="preserve">
+    <value>Lookup 16</value>
+  </data>
+  <data name="lookup16_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 16. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup17_Name" xml:space="preserve">
+    <value>Lookup 17</value>
+  </data>
+  <data name="lookup17_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 17. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup18_Name" xml:space="preserve">
+    <value>Lookup 18</value>
+  </data>
+  <data name="lookup18_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 18. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup19_Name" xml:space="preserve">
+    <value>Lookup 19</value>
+  </data>
+  <data name="lookup19_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 19. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="lookup20_Name" xml:space="preserve">
+    <value>Lookup 20</value>
+  </data>
+  <data name="lookup20_Desc" xml:space="preserve">
+    <value>Lookup column that holds selection 20. It must point to the same table as Lookup 1. Keep it on the form in a hidden section, and don't lock it: while it's locked, changes that need it are blocked.</value>
+  </data>
+  <data name="displayMode_Name" xml:space="preserve">
+    <value>Display mode</value>
+  </data>
+  <data name="displayMode_Desc" xml:space="preserve">
+    <value>How the field looks: a lookup, a dropdown like a choice field, radio buttons or buttons.</value>
+  </data>
+  <data name="displayMode_Lookup" xml:space="preserve">
+    <value>Lookup</value>
+  </data>
+  <data name="displayMode_Dropdown" xml:space="preserve">
+    <value>Dropdown</value>
+  </data>
+  <data name="displayMode_Radio" xml:space="preserve">
+    <value>Radio buttons</value>
+  </data>
+  <data name="displayMode_Buttons" xml:space="preserve">
+    <value>Buttons</value>
+  </data>
+  <data name="maxSelections_Name" xml:space="preserve">
+    <value>Maximum selections</value>
+  </data>
+  <data name="maxSelections_Desc" xml:space="preserve">
+    <value>Most records the field can hold, from 1 to the number of Lookup columns. Bind it to a whole number column to set it per record, for example from a business rule. Blank uses every Lookup column. When the bound column is cleared while the record is open, the field keeps the last limit until the record is reloaded. Records already above the limit are kept.</value>
+  </data>
+  <data name="hiddenColumns_Name" xml:space="preserve">
+    <value>Hidden lookup columns</value>
+  </data>
+  <data name="hiddenColumns_Desc" xml:space="preserve">
+    <value>Stop at the first hidden one: the field stops before the first Lookup 2 to 20 column whose field is on the form but hidden, for example by a business rule, so the limit follows the form. Put the Lookup 2 to 20 fields in a hidden section and leave the fields themselves visible. Applies on the record's main form and in quick create forms.</value>
+  </data>
+  <data name="hiddenColumns_Fill" xml:space="preserve">
+    <value>Fill them</value>
+  </data>
+  <data name="hiddenColumns_Skip" xml:space="preserve">
+    <value>Stop at the first hidden one</value>
+  </data>
+  <data name="chipColumns_Name" xml:space="preserve">
+    <value>Chip text columns</value>
+  </data>
+  <data name="chipColumns_Desc" xml:space="preserve">
+    <value>Up to 5 columns shown after the record name, separated by commas. Example: emailaddress1.</value>
+  </data>
+  <data name="chipFormat_Name" xml:space="preserve">
+    <value>Chip text format</value>
+  </data>
+  <data name="chipFormat_Desc" xml:space="preserve">
+    <value>How the chip text columns follow the name.</value>
+  </data>
+  <data name="chipFormat_Separator" xml:space="preserve">
+    <value>Separator: Name - Detail</value>
+  </data>
+  <data name="chipFormat_Brackets" xml:space="preserve">
+    <value>Brackets: Name (Detail)</value>
+  </data>
+  <data name="separator_Name" xml:space="preserve">
+    <value>Chip text separator</value>
+  </data>
+  <data name="separator_Desc" xml:space="preserve">
+    <value>The text between the name and each chip text column, or between the columns inside brackets. Blank uses a dash, or a comma inside brackets. A comma or a semicolon gets a space after it, and any other text a space on each side.</value>
+  </data>
+  <data name="summary_Name" xml:space="preserve">
+    <value>Selections summary</value>
+  </data>
+  <data name="summary_Desc" xml:space="preserve">
+    <value>A text column that FlexLookup fills with the selected records' chip text, separated by semicolons, whenever someone changes the selection in this field, and from then on whenever the Lookup columns change while the record is open. It isn't written when a record opens or when the Lookup columns change outside the form, so fill existing records once. Secured chip text columns are left out, anyone who can read this column can read the text, and people who can't edit it can't change the selection.</value>
+  </data>
+  <data name="rowColumns_Name" xml:space="preserve">
+    <value>Row details</value>
+  </data>
+  <data name="rowColumns_Desc" xml:space="preserve">
+    <value>Lookup mode only. Up to 5 columns shown under each record in the list, separated by commas. Blank uses the view's or FetchXML's columns.</value>
+  </data>
+  <data name="moreChips_Name" xml:space="preserve">
+    <value>+N</value>
+  </data>
+  <data name="moreChips_Desc" xml:space="preserve">
+    <value>Lookup mode only. On: selections stay on one line and the rest go behind +N. Off: every selection stays visible.</value>
+  </data>
+  <data name="moreChips_On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="moreChips_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="checkboxes_Name" xml:space="preserve">
+    <value>Checkboxes</value>
+  </data>
+  <data name="checkboxes_Desc" xml:space="preserve">
+    <value>Lookup mode only. On: tick several records in the list without reopening it.</value>
+  </data>
+  <data name="checkboxes_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="checkboxes_On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="searchRow_Name" xml:space="preserve">
+    <value>Search row</value>
+  </data>
+  <data name="searchRow_Desc" xml:space="preserve">
+    <value>Lookup mode only. When the search box shows once something is selected. Always. On hover: while the mouse is over the field or it has the focus. On click: once the field is clicked or has the focus. An empty field always shows it.</value>
+  </data>
+  <data name="searchRow_Always" xml:space="preserve">
+    <value>Always</value>
+  </data>
+  <data name="searchRow_OnHover" xml:space="preserve">
+    <value>On hover</value>
+  </data>
+  <data name="searchRow_OnClick" xml:space="preserve">
+    <value>On click</value>
+  </data>
+  <data name="searchIcon_Name" xml:space="preserve">
+    <value>Magnifier</value>
+  </data>
+  <data name="searchIcon_Desc" xml:space="preserve">
+    <value>Lookup mode only. Where the magnifier shows while Search row hides the search box. With the search row: it shows and hides with the search box. Always, in the bottom corner: it stays at the end of the last row of selected records, and moves down into the search box when it opens.</value>
+  </data>
+  <data name="searchIcon_WithSearchRow" xml:space="preserve">
+    <value>With the search row</value>
+  </data>
+  <data name="searchIcon_BottomCorner" xml:space="preserve">
+    <value>Always, in the bottom corner</value>
+  </data>
+  <data name="openOnClick_Name" xml:space="preserve">
+    <value>Open list on click</value>
+  </data>
+  <data name="openOnClick_Desc" xml:space="preserve">
+    <value>Lookup mode only. On: the first click shows the records instead of "Type to search".</value>
+  </data>
+  <data name="openOnClick_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="openOnClick_On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="recentRecords_Name" xml:space="preserve">
+    <value>Recent records</value>
+  </data>
+  <data name="recentRecords_Desc" xml:space="preserve">
+    <value>Lookup mode only. Show: a click in the empty search box first lists the records you opened recently, like the native lookup.</value>
+  </data>
+  <data name="recentRecords_Show" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="recentRecords_Hide" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="listHeader_Name" xml:space="preserve">
+    <value>List header</value>
+  </data>
+  <data name="listHeader_Desc" xml:space="preserve">
+    <value>Lookup mode only. The heading at the top of the list. Blank: the table's plural name. label: the field's label on the form. blank: the heading bar without text. none: no heading bar, except over recent records, where it holds the All records switch. Any other text shows as entered, and after Recent over recent records. With Checkboxes On, the bar also shows the number selected.</value>
+  </data>
+  <data name="placeholder_Name" xml:space="preserve">
+    <value>Placeholder</value>
+  </data>
+  <data name="placeholder_Desc" xml:space="preserve">
+    <value>Lookup mode only. Text in the empty search box. Blank: "Look for" and the column's name when the field can hold only one record, "Select or search options" when it can hold several. "Select or search options" entered here shows in each user's language, English or French. Any other text shows as entered.</value>
+  </data>
+  <data name="searchFrom_Name" xml:space="preserve">
+    <value>Search from</value>
+  </data>
+  <data name="searchFrom_Desc" xml:space="preserve">
+    <value>Lookup mode only. Characters typed before searching. Default uses the environment setting (2 characters).</value>
+  </data>
+  <data name="searchFrom_Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="searchFrom_One" xml:space="preserve">
+    <value>1 character</value>
+  </data>
+  <data name="searchFrom_Two" xml:space="preserve">
+    <value>2 characters</value>
+  </data>
+  <data name="searchFrom_Three" xml:space="preserve">
+    <value>3 characters</value>
+  </data>
+  <data name="searchDelay_Name" xml:space="preserve">
+    <value>Search delay (ms)</value>
+  </data>
+  <data name="searchDelay_Desc" xml:space="preserve">
+    <value>Lookup mode only. Wait after typing stops before searching, 250 to 3000. Blank uses the environment setting.</value>
+  </data>
+  <data name="viewId_Name" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="viewId_Desc" xml:space="preserve">
+    <value>ID of the lookup view used for results. Blank uses the field's view on the form. Use View or FetchXML, not both.</value>
+  </data>
+  <data name="fetchXml_Name" xml:space="preserve">
+    <value>FetchXML</value>
+  </data>
+  <data name="fetchXml_Desc" xml:space="preserve">
+    <value>A FetchXML query on the lookup table that picks and orders the records, in place of View. Condition values can use {value1} to {value3}, {currentuser} and {recordid}. Its top and count are ignored: Option limit and paging apply.</value>
+  </data>
+  <data name="searchColumns_Name" xml:space="preserve">
+    <value>Search columns</value>
+  </data>
+  <data name="searchColumns_Desc" xml:space="preserve">
+    <value>Lookup mode only. Up to 10 single line of text columns the typed text is matched against, separated by commas. Blank uses the Quick Find view's columns.</value>
+  </data>
+  <data name="match_Name" xml:space="preserve">
+    <value>Match</value>
+  </data>
+  <data name="match_Desc" xml:space="preserve">
+    <value>Lookup mode only. How typed text finds records. Begins with: like the native lookup. All words: also finds records where each typed word, in any order, begins one of the search columns. Contains: the text can be anywhere in a search column, which is slower on large tables.</value>
+  </data>
+  <data name="match_BeginsWith" xml:space="preserve">
+    <value>Begins with</value>
+  </data>
+  <data name="match_AllWords" xml:space="preserve">
+    <value>All words</value>
+  </data>
+  <data name="match_Contains" xml:space="preserve">
+    <value>Contains</value>
+  </data>
+  <data name="filterField_Name" xml:space="preserve">
+    <value>Filter by field</value>
+  </data>
+  <data name="filterField_Desc" xml:space="preserve">
+    <value>Another lookup on this form whose value filters the records.</value>
+  </data>
+  <data name="filterColumn_Name" xml:space="preserve">
+    <value>Filter column</value>
+  </data>
+  <data name="filterColumn_Desc" xml:space="preserve">
+    <value>Lookup column on this field's table that must match Filter by field.</value>
+  </data>
+  <data name="filterChange_Name" xml:space="preserve">
+    <value>When the filter changes</value>
+  </data>
+  <data name="filterChange_Desc" xml:space="preserve">
+    <value>When Filter by field changes: keep the selections, or remove the ones that no longer match. Filter values and Extra filter never remove selections.</value>
+  </data>
+  <data name="filterChange_Keep" xml:space="preserve">
+    <value>Keep selections</value>
+  </data>
+  <data name="filterChange_Clear" xml:space="preserve">
+    <value>Remove selections that don't match</value>
+  </data>
+  <data name="filterEmpty_Name" xml:space="preserve">
+    <value>When the filter is empty</value>
+  </data>
+  <data name="filterEmpty_Desc" xml:space="preserve">
+    <value>Show all records, or none until Filter by field and the filter values used in the FetchXML have a value, and until the record is saved when the FetchXML uses {recordid}.</value>
+  </data>
+  <data name="filterEmpty_ShowAll" xml:space="preserve">
+    <value>Show all records</value>
+  </data>
+  <data name="filterEmpty_ShowNone" xml:space="preserve">
+    <value>Show no records</value>
+  </data>
+  <data name="filterValue1_Name" xml:space="preserve">
+    <value>Filter value 1</value>
+  </data>
+  <data name="filterValue1_Desc" xml:space="preserve">
+    <value>A column on this form whose value replaces {value1} in the FetchXML, to filter by a lookup, choice, yes/no, text, number or date. When it's empty, "When the filter is empty" applies.</value>
+  </data>
+  <data name="filterValue2_Name" xml:space="preserve">
+    <value>Filter value 2</value>
+  </data>
+  <data name="filterValue2_Desc" xml:space="preserve">
+    <value>A column on this form whose value replaces {value2} in the FetchXML, to filter by a lookup, choice, yes/no, text, number or date. When it's empty, "When the filter is empty" applies.</value>
+  </data>
+  <data name="filterValue3_Name" xml:space="preserve">
+    <value>Filter value 3</value>
+  </data>
+  <data name="filterValue3_Desc" xml:space="preserve">
+    <value>A column on this form whose value replaces {value3} in the FetchXML, to filter by a lookup, choice, yes/no, text, number or date. When it's empty, "When the filter is empty" applies.</value>
+  </data>
+  <data name="extraFilter_Name" xml:space="preserve">
+    <value>Extra filter</value>
+  </data>
+  <data name="extraFilter_Desc" xml:space="preserve">
+    <value>A text column that a form script fills with a FetchXML &lt;filter&gt; on the lookup table. FlexLookup adds it to the view or FetchXML. In the script, call setSubmitMode("never") on the column so the filter isn't saved with the record.</value>
+  </data>
+  <data name="newButton_Name" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="newButton_Desc" xml:space="preserve">
+    <value>Lookup mode only. What New opens. Default and Quick create form: the quick create form, or the main form in a dialog when there is none. Hide, and no strip at the bottom of the list: the list ends after its last record, and the strip comes back only to hold More...</value>
+  </data>
+  <data name="newButton_Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="newButton_Dialog" xml:space="preserve">
+    <value>Main form in a dialog</value>
+  </data>
+  <data name="newButton_QuickCreate" xml:space="preserve">
+    <value>Quick create form</value>
+  </data>
+  <data name="newButton_NewWindow" xml:space="preserve">
+    <value>New window</value>
+  </data>
+  <data name="newButton_Hide" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="newButton_NoStrip" xml:space="preserve">
+    <value>Hide, and no strip at the bottom of the list</value>
+  </data>
+  <data name="advancedLookup_Name" xml:space="preserve">
+    <value>Advanced lookup</value>
+  </data>
+  <data name="advancedLookup_Desc" xml:space="preserve">
+    <value>Dropdown, Radio buttons and Buttons only. Whether More... opens Advanced lookup once the list holds Option limit records. Show: not while Filter by field, FetchXML or Extra filter narrows the list. Hide: More... only loads the rest of a short list. Show, also when filtered: keeps it and applies the same filter in Advanced lookup, except when the FetchXML uses link-entity, or a condition with entityname or valueof, which Advanced lookup can't apply. With FetchXML, Advanced lookup starts from the field's view on the form, or else the table's default lookup view, so it can't show records that view leaves out, such as inactive ones.</value>
+  </data>
+  <data name="advancedLookup_Show" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="advancedLookup_Hide" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="advancedLookup_Filtered" xml:space="preserve">
+    <value>Show, also when filtered</value>
+  </data>
+  <data name="chipClick_Name" xml:space="preserve">
+    <value>Chip click</value>
+  </data>
+  <data name="chipClick_Desc" xml:space="preserve">
+    <value>Lookup mode only. What clicking a selected record does.</value>
+  </data>
+  <data name="chipClick_SameWindow" xml:space="preserve">
+    <value>Open in the same window</value>
+  </data>
+  <data name="chipClick_NewWindow" xml:space="preserve">
+    <value>Open in a new window</value>
+  </data>
+  <data name="chipClick_Dialog" xml:space="preserve">
+    <value>Open in a dialog</value>
+  </data>
+  <data name="chipClick_Off" xml:space="preserve">
+    <value>Nothing</value>
+  </data>
+  <data name="showIcon_Name" xml:space="preserve">
+    <value>Table icons</value>
+  </data>
+  <data name="showIcon_Desc" xml:space="preserve">
+    <value>Lookup mode only. Show: chips and list rows show the table's icon, as in the native lookup. Hide: no icons.</value>
+  </data>
+  <data name="showIcon_Show" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="showIcon_Hide" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="layout_Name" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="layout_Desc" xml:space="preserve">
+    <value>Radio buttons and Buttons. Default: radio buttons one per line, buttons side by side.</value>
+  </data>
+  <data name="layout_Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="layout_Vertical" xml:space="preserve">
+    <value>One per line</value>
+  </data>
+  <data name="layout_Horizontal" xml:space="preserve">
+    <value>Side by side</value>
+  </data>
+  <data name="optionLimit_Name" xml:space="preserve">
+    <value>Option limit</value>
+  </data>
+  <data name="optionLimit_Desc" xml:space="preserve">
+    <value>Dropdown, Radio buttons and Buttons: most records listed, 1 to 200. Blank uses 100. Records past the limit are reached through More... when it's shown.</value>
+  </data>
+</root>

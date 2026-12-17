@@ -1,0 +1,11 @@
+node_modules/
+out/
+obj/
+bin/
+generated/
+dist/
+*.binlog
+.vs/
+~$*
+.DS_Store
+Thumbs.db

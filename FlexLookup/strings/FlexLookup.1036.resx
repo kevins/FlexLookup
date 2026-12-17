@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlName" xml:space="preserve">
+    <value>FlexLookup</value>
+  </data>
+  <data name="ControlDescription" xml:space="preserve">
+    <value>Une recherche qui peut contenir plusieurs enregistrements dans jusqu’à 20 colonnes de recherche, affichée comme une recherche, une liste déroulante, des boutons radio ou des boutons.</value>
+  </data>
+  <data name="lookup1_Name" xml:space="preserve">
+    <value>Lookup 1</value>
+  </data>
+  <data name="lookup1_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la première sélection. Le contrôle remplace ce champ.</value>
+  </data>
+  <data name="lookup2_Name" xml:space="preserve">
+    <value>Lookup 2</value>
+  </data>
+  <data name="lookup2_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 2. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup3_Name" xml:space="preserve">
+    <value>Lookup 3</value>
+  </data>
+  <data name="lookup3_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 3. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup4_Name" xml:space="preserve">
+    <value>Lookup 4</value>
+  </data>
+  <data name="lookup4_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 4. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup5_Name" xml:space="preserve">
+    <value>Lookup 5</value>
+  </data>
+  <data name="lookup5_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 5. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup6_Name" xml:space="preserve">
+    <value>Lookup 6</value>
+  </data>
+  <data name="lookup6_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 6. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup7_Name" xml:space="preserve">
+    <value>Lookup 7</value>
+  </data>
+  <data name="lookup7_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 7. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup8_Name" xml:space="preserve">
+    <value>Lookup 8</value>
+  </data>
+  <data name="lookup8_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 8. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup9_Name" xml:space="preserve">
+    <value>Lookup 9</value>
+  </data>
+  <data name="lookup9_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 9. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup10_Name" xml:space="preserve">
+    <value>Lookup 10</value>
+  </data>
+  <data name="lookup10_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 10. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup11_Name" xml:space="preserve">
+    <value>Lookup 11</value>
+  </data>
+  <data name="lookup11_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 11. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup12_Name" xml:space="preserve">
+    <value>Lookup 12</value>
+  </data>
+  <data name="lookup12_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 12. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup13_Name" xml:space="preserve">
+    <value>Lookup 13</value>
+  </data>
+  <data name="lookup13_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 13. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup14_Name" xml:space="preserve">
+    <value>Lookup 14</value>
+  </data>
+  <data name="lookup14_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 14. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup15_Name" xml:space="preserve">
+    <value>Lookup 15</value>
+  </data>
+  <data name="lookup15_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 15. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup16_Name" xml:space="preserve">
+    <value>Lookup 16</value>
+  </data>
+  <data name="lookup16_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 16. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup17_Name" xml:space="preserve">
+    <value>Lookup 17</value>
+  </data>
+  <data name="lookup17_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 17. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup18_Name" xml:space="preserve">
+    <value>Lookup 18</value>
+  </data>
+  <data name="lookup18_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 18. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup19_Name" xml:space="preserve">
+    <value>Lookup 19</value>
+  </data>
+  <data name="lookup19_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 19. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="lookup20_Name" xml:space="preserve">
+    <value>Lookup 20</value>
+  </data>
+  <data name="lookup20_Desc" xml:space="preserve">
+    <value>Colonne de recherche qui contient la sélection 20. Elle doit pointer vers la même table que Lookup 1. Gardez-la sur le formulaire dans une section masquée, sans la verrouiller : tant qu’elle est verrouillée, les modifications qui en ont besoin sont bloquées.</value>
+  </data>
+  <data name="displayMode_Name" xml:space="preserve">
+    <value>Mode d’affichage</value>
+  </data>
+  <data name="displayMode_Desc" xml:space="preserve">
+    <value>Apparence du champ : une recherche, une liste déroulante comme un champ de choix, des boutons radio ou des boutons.</value>
+  </data>
+  <data name="displayMode_Lookup" xml:space="preserve">
+    <value>Recherche</value>
+  </data>
+  <data name="displayMode_Dropdown" xml:space="preserve">
+    <value>Liste déroulante</value>
+  </data>
+  <data name="displayMode_Radio" xml:space="preserve">
+    <value>Boutons radio</value>
+  </data>
+  <data name="displayMode_Buttons" xml:space="preserve">
+    <value>Boutons</value>
+  </data>
+  <data name="maxSelections_Name" xml:space="preserve">
+    <value>Nombre maximal de sélections</value>
+  </data>
+  <data name="maxSelections_Desc" xml:space="preserve">
+    <value>Nombre maximal d’enregistrements dans le champ, de 1 au nombre de colonnes Lookup. Liez-le à une colonne de nombre entier pour le définir par enregistrement, par exemple avec une règle métier. Vide : toutes les colonnes Lookup. Quand la colonne liée est vidée pendant que l’enregistrement est ouvert, le champ garde la dernière limite jusqu’à ce que l’enregistrement soit rechargé. Les enregistrements déjà au-delà de la limite sont conservés.</value>
+  </data>
+  <data name="hiddenColumns_Name" xml:space="preserve">
+    <value>Colonnes de recherche masquées</value>
+  </data>
+  <data name="hiddenColumns_Desc" xml:space="preserve">
+    <value>S’arrêter à la première masquée : le champ s’arrête avant la première colonne Lookup 2 à 20 dont le champ est sur le formulaire mais masqué, par exemple par une règle métier, et la limite suit le formulaire. Placez les champs Lookup 2 à 20 dans une section masquée et laissez les champs eux-mêmes visibles. S’applique au formulaire principal de l’enregistrement et aux formulaires de création rapide.</value>
+  </data>
+  <data name="hiddenColumns_Fill" xml:space="preserve">
+    <value>Les remplir</value>
+  </data>
+  <data name="hiddenColumns_Skip" xml:space="preserve">
+    <value>S’arrêter à la première masquée</value>
+  </data>
+  <data name="chipColumns_Name" xml:space="preserve">
+    <value>Colonnes du texte des puces</value>
+  </data>
+  <data name="chipColumns_Desc" xml:space="preserve">
+    <value>Jusqu’à 5 colonnes affichées après le nom de l’enregistrement, séparées par des virgules. Exemple : emailaddress1.</value>
+  </data>
+  <data name="chipFormat_Name" xml:space="preserve">
+    <value>Format du texte des puces</value>
+  </data>
+  <data name="chipFormat_Desc" xml:space="preserve">
+    <value>Comment les colonnes du texte des puces suivent le nom.</value>
+  </data>
+  <data name="chipFormat_Separator" xml:space="preserve">
+    <value>Séparateur : Nom - Détail</value>
+  </data>
+  <data name="chipFormat_Brackets" xml:space="preserve">
+    <value>Parenthèses : Nom (Détail)</value>
+  </data>
+  <data name="separator_Name" xml:space="preserve">
+    <value>Séparateur du texte des puces</value>
+  </data>
+  <data name="separator_Desc" xml:space="preserve">
+    <value>Le texte entre le nom et chaque colonne du texte des puces, ou entre les colonnes entre parenthèses. Vide : un tiret, ou une virgule entre parenthèses. Une virgule ou un point-virgule est suivi d’un espace, et tout autre texte est entouré d’espaces.</value>
+  </data>
+  <data name="summary_Name" xml:space="preserve">
+    <value>Résumé des sélections</value>
+  </data>
+  <data name="summary_Desc" xml:space="preserve">
+    <value>Une colonne de texte que FlexLookup remplit avec le texte des puces des enregistrements sélectionnés, séparés par des points-virgules, chaque fois que quelqu’un change la sélection dans ce champ et, par la suite, chaque fois que les colonnes Lookup changent tant que l’enregistrement est ouvert. Elle n’est pas écrite à l’ouverture d’un enregistrement ni quand les colonnes Lookup changent hors du formulaire : remplissez donc une fois les enregistrements existants. Les colonnes sécurisées du texte des puces sont omises, quiconque peut lire cette colonne peut lire le texte, et les personnes qui ne peuvent pas la modifier ne peuvent pas changer la sélection.</value>
+  </data>
+  <data name="rowColumns_Name" xml:space="preserve">
+    <value>Détails des lignes</value>
+  </data>
+  <data name="rowColumns_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Jusqu’à 5 colonnes affichées sous chaque enregistrement de la liste, séparées par des virgules. Vide : les colonnes de la vue ou du FetchXML.</value>
+  </data>
+  <data name="moreChips_Name" xml:space="preserve">
+    <value>+N</value>
+  </data>
+  <data name="moreChips_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Activé : les sélections restent sur une ligne et les autres passent derrière +N. Désactivé : toutes les sélections restent visibles.</value>
+  </data>
+  <data name="moreChips_On" xml:space="preserve">
+    <value>Activé</value>
+  </data>
+  <data name="moreChips_Off" xml:space="preserve">
+    <value>Désactivé</value>
+  </data>
+  <data name="checkboxes_Name" xml:space="preserve">
+    <value>Cases à cocher</value>
+  </data>
+  <data name="checkboxes_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Activé : cochez plusieurs enregistrements dans la liste sans la rouvrir.</value>
+  </data>
+  <data name="checkboxes_Off" xml:space="preserve">
+    <value>Désactivé</value>
+  </data>
+  <data name="checkboxes_On" xml:space="preserve">
+    <value>Activé</value>
+  </data>
+  <data name="searchRow_Name" xml:space="preserve">
+    <value>Ligne de recherche</value>
+  </data>
+  <data name="searchRow_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Quand la zone de recherche s’affiche une fois un enregistrement sélectionné. Toujours. Au survol : quand la souris est sur le champ ou qu’il a le focus. Au clic : une fois le champ cliqué ou quand il a le focus. Un champ vide l’affiche toujours.</value>
+  </data>
+  <data name="searchRow_Always" xml:space="preserve">
+    <value>Toujours</value>
+  </data>
+  <data name="searchRow_OnHover" xml:space="preserve">
+    <value>Au survol</value>
+  </data>
+  <data name="searchRow_OnClick" xml:space="preserve">
+    <value>Au clic</value>
+  </data>
+  <data name="searchIcon_Name" xml:space="preserve">
+    <value>Loupe</value>
+  </data>
+  <data name="searchIcon_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Où la loupe s’affiche quand Ligne de recherche masque la zone de recherche. Avec la ligne de recherche : elle s’affiche et se masque avec la zone de recherche. Toujours, dans le coin inférieur : elle reste au bout de la dernière ligne des enregistrements sélectionnés et descend dans la zone de recherche quand celle-ci s’ouvre.</value>
+  </data>
+  <data name="searchIcon_WithSearchRow" xml:space="preserve">
+    <value>Avec la ligne de recherche</value>
+  </data>
+  <data name="searchIcon_BottomCorner" xml:space="preserve">
+    <value>Toujours, dans le coin inférieur</value>
+  </data>
+  <data name="openOnClick_Name" xml:space="preserve">
+    <value>Ouvrir la liste au clic</value>
+  </data>
+  <data name="openOnClick_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Activé : le premier clic affiche les enregistrements au lieu de « Tapez pour rechercher ».</value>
+  </data>
+  <data name="openOnClick_Off" xml:space="preserve">
+    <value>Désactivé</value>
+  </data>
+  <data name="openOnClick_On" xml:space="preserve">
+    <value>Activé</value>
+  </data>
+  <data name="recentRecords_Name" xml:space="preserve">
+    <value>Enregistrements récents</value>
+  </data>
+  <data name="recentRecords_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Afficher : un clic dans la zone de recherche vide affiche d’abord les enregistrements ouverts récemment, comme la recherche native.</value>
+  </data>
+  <data name="recentRecords_Show" xml:space="preserve">
+    <value>Afficher</value>
+  </data>
+  <data name="recentRecords_Hide" xml:space="preserve">
+    <value>Masquer</value>
+  </data>
+  <data name="listHeader_Name" xml:space="preserve">
+    <value>En-tête de la liste</value>
+  </data>
+  <data name="listHeader_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Le titre en haut de la liste. Vide : le nom pluriel de la table. label : l’étiquette du champ sur le formulaire. blank : la barre de titre sans texte. none : aucune barre de titre, sauf au-dessus des enregistrements récents, où elle contient le bouton Tous les enregistrements. Tout autre texte s’affiche tel quel, et après Récents au-dessus des enregistrements récents. Avec Cases à cocher activé, la barre affiche aussi le nombre sélectionné.</value>
+  </data>
+  <data name="placeholder_Name" xml:space="preserve">
+    <value>Texte indicatif</value>
+  </data>
+  <data name="placeholder_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Texte de la zone de recherche vide. Vide : « Rechercher » et le nom de la colonne quand le champ ne peut contenir qu’un enregistrement, « Sélectionner ou rechercher des options » quand il peut en contenir plusieurs. « Sélectionner ou rechercher des options » saisi ici s’affiche dans la langue de chaque utilisateur, anglais ou français. Tout autre texte s’affiche tel quel.</value>
+  </data>
+  <data name="searchFrom_Name" xml:space="preserve">
+    <value>Rechercher à partir de</value>
+  </data>
+  <data name="searchFrom_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Caractères tapés avant la recherche. Par défaut : le paramètre de l’environnement (2 caractères).</value>
+  </data>
+  <data name="searchFrom_Default" xml:space="preserve">
+    <value>Par défaut</value>
+  </data>
+  <data name="searchFrom_One" xml:space="preserve">
+    <value>1 caractère</value>
+  </data>
+  <data name="searchFrom_Two" xml:space="preserve">
+    <value>2 caractères</value>
+  </data>
+  <data name="searchFrom_Three" xml:space="preserve">
+    <value>3 caractères</value>
+  </data>
+  <data name="searchDelay_Name" xml:space="preserve">
+    <value>Délai de recherche (ms)</value>
+  </data>
+  <data name="searchDelay_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Attente après la frappe avant la recherche, de 250 à 3000. Vide : le paramètre de l’environnement.</value>
+  </data>
+  <data name="viewId_Name" xml:space="preserve">
+    <value>Vue</value>
+  </data>
+  <data name="viewId_Desc" xml:space="preserve">
+    <value>ID de la vue de recherche utilisée pour les résultats. Vide : la vue du champ sur le formulaire. Utilisez Vue ou FetchXML, pas les deux.</value>
+  </data>
+  <data name="fetchXml_Name" xml:space="preserve">
+    <value>FetchXML</value>
+  </data>
+  <data name="fetchXml_Desc" xml:space="preserve">
+    <value>Une requête FetchXML sur la table de recherche qui choisit et trie les enregistrements, à la place de Vue. Les valeurs des conditions peuvent utiliser {value1} à {value3}, {currentuser} et {recordid}. Ses attributs top et count sont ignorés : Limite d’options et la pagination s’appliquent.</value>
+  </data>
+  <data name="searchColumns_Name" xml:space="preserve">
+    <value>Colonnes de recherche</value>
+  </data>
+  <data name="searchColumns_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Jusqu’à 10 colonnes de texte (Une seule ligne de texte) comparées au texte tapé, séparées par des virgules. Vide : les colonnes de la vue Recherche rapide.</value>
+  </data>
+  <data name="match_Name" xml:space="preserve">
+    <value>Correspondance</value>
+  </data>
+  <data name="match_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Comment le texte tapé trouve les enregistrements. Commence par : comme la recherche native. Tous les mots : trouve aussi les enregistrements dont chaque mot tapé, dans n’importe quel ordre, commence une des colonnes de recherche. Contient : le texte peut se trouver n’importe où dans une colonne de recherche, ce qui est plus lent sur les grandes tables.</value>
+  </data>
+  <data name="match_BeginsWith" xml:space="preserve">
+    <value>Commence par</value>
+  </data>
+  <data name="match_AllWords" xml:space="preserve">
+    <value>Tous les mots</value>
+  </data>
+  <data name="match_Contains" xml:space="preserve">
+    <value>Contient</value>
+  </data>
+  <data name="filterField_Name" xml:space="preserve">
+    <value>Filtrer par champ</value>
+  </data>
+  <data name="filterField_Desc" xml:space="preserve">
+    <value>Une autre recherche de ce formulaire dont la valeur filtre les enregistrements.</value>
+  </data>
+  <data name="filterColumn_Name" xml:space="preserve">
+    <value>Colonne de filtre</value>
+  </data>
+  <data name="filterColumn_Desc" xml:space="preserve">
+    <value>Colonne de recherche de la table de ce champ qui doit correspondre à Filtrer par champ.</value>
+  </data>
+  <data name="filterChange_Name" xml:space="preserve">
+    <value>Quand le filtre change</value>
+  </data>
+  <data name="filterChange_Desc" xml:space="preserve">
+    <value>Quand Filtrer par champ change : garder les sélections, ou retirer celles qui ne correspondent plus. Les valeurs de filtre et le filtre supplémentaire ne retirent jamais de sélections.</value>
+  </data>
+  <data name="filterChange_Keep" xml:space="preserve">
+    <value>Garder les sélections</value>
+  </data>
+  <data name="filterChange_Clear" xml:space="preserve">
+    <value>Retirer les sélections qui ne correspondent pas</value>
+  </data>
+  <data name="filterEmpty_Name" xml:space="preserve">
+    <value>Quand le filtre est vide</value>
+  </data>
+  <data name="filterEmpty_Desc" xml:space="preserve">
+    <value>Afficher tous les enregistrements, ou aucun tant que Filtrer par champ ou l’une des valeurs de filtre utilisées dans le FetchXML est vide, ou que l’enregistrement n’est pas encore sauvegardé quand le FetchXML utilise {recordid}.</value>
+  </data>
+  <data name="filterEmpty_ShowAll" xml:space="preserve">
+    <value>Afficher tous les enregistrements</value>
+  </data>
+  <data name="filterEmpty_ShowNone" xml:space="preserve">
+    <value>N’afficher aucun enregistrement</value>
+  </data>
+  <data name="filterValue1_Name" xml:space="preserve">
+    <value>Valeur de filtre 1</value>
+  </data>
+  <data name="filterValue1_Desc" xml:space="preserve">
+    <value>Une colonne de ce formulaire dont la valeur remplace {value1} dans le FetchXML, pour filtrer par une recherche, un choix, un oui/non, un texte, un nombre ou une date. Quand elle est vide, « Quand le filtre est vide » s’applique.</value>
+  </data>
+  <data name="filterValue2_Name" xml:space="preserve">
+    <value>Valeur de filtre 2</value>
+  </data>
+  <data name="filterValue2_Desc" xml:space="preserve">
+    <value>Une colonne de ce formulaire dont la valeur remplace {value2} dans le FetchXML, pour filtrer par une recherche, un choix, un oui/non, un texte, un nombre ou une date. Quand elle est vide, « Quand le filtre est vide » s’applique.</value>
+  </data>
+  <data name="filterValue3_Name" xml:space="preserve">
+    <value>Valeur de filtre 3</value>
+  </data>
+  <data name="filterValue3_Desc" xml:space="preserve">
+    <value>Une colonne de ce formulaire dont la valeur remplace {value3} dans le FetchXML, pour filtrer par une recherche, un choix, un oui/non, un texte, un nombre ou une date. Quand elle est vide, « Quand le filtre est vide » s’applique.</value>
+  </data>
+  <data name="extraFilter_Name" xml:space="preserve">
+    <value>Filtre supplémentaire</value>
+  </data>
+  <data name="extraFilter_Desc" xml:space="preserve">
+    <value>Une colonne de texte qu’un script de formulaire remplit avec un &lt;filter&gt; FetchXML sur la table de recherche. FlexLookup l’ajoute à la vue ou au FetchXML. Dans le script, appelez setSubmitMode("never") sur la colonne pour que le filtre ne soit pas sauvegardé avec l’enregistrement.</value>
+  </data>
+  <data name="newButton_Name" xml:space="preserve">
+    <value>Nouveau</value>
+  </data>
+  <data name="newButton_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Ce que Nouveau ouvre. Par défaut et Formulaire de création rapide : le formulaire de création rapide ou, s’il n’y en a pas, le formulaire principal dans une boîte de dialogue. Masquer, sans bande au bas de la liste : la liste se termine après son dernier enregistrement, et la bande ne revient que pour afficher Plus...</value>
+  </data>
+  <data name="newButton_Default" xml:space="preserve">
+    <value>Par défaut</value>
+  </data>
+  <data name="newButton_Dialog" xml:space="preserve">
+    <value>Formulaire principal dans une boîte de dialogue</value>
+  </data>
+  <data name="newButton_QuickCreate" xml:space="preserve">
+    <value>Formulaire de création rapide</value>
+  </data>
+  <data name="newButton_NewWindow" xml:space="preserve">
+    <value>Nouvelle fenêtre</value>
+  </data>
+  <data name="newButton_Hide" xml:space="preserve">
+    <value>Masquer</value>
+  </data>
+  <data name="newButton_NoStrip" xml:space="preserve">
+    <value>Masquer, sans bande au bas de la liste</value>
+  </data>
+  <data name="advancedLookup_Name" xml:space="preserve">
+    <value>Recherche avancée</value>
+  </data>
+  <data name="advancedLookup_Desc" xml:space="preserve">
+    <value>Liste déroulante, Boutons radio et Boutons uniquement. Indique si Plus... ouvre la recherche avancée quand la liste atteint la Limite d’options. Afficher : pas quand Filtrer par champ, FetchXML ou Filtre supplémentaire restreint la liste. Masquer : Plus... charge seulement le reste d’une courte liste. Afficher, même avec un filtre : la garde et y applique le même filtre, sauf si le FetchXML utilise link-entity, ou une condition avec entityname ou valueof, que la recherche avancée ne peut pas appliquer. Avec FetchXML, la recherche avancée part de la vue du champ sur le formulaire, ou sinon de la vue de recherche par défaut de la table : elle ne peut pas montrer les enregistrements que cette vue exclut, comme les inactifs.</value>
+  </data>
+  <data name="advancedLookup_Show" xml:space="preserve">
+    <value>Afficher</value>
+  </data>
+  <data name="advancedLookup_Hide" xml:space="preserve">
+    <value>Masquer</value>
+  </data>
+  <data name="advancedLookup_Filtered" xml:space="preserve">
+    <value>Afficher, même avec un filtre</value>
+  </data>
+  <data name="chipClick_Name" xml:space="preserve">
+    <value>Clic sur une puce</value>
+  </data>
+  <data name="chipClick_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Ce que fait un clic sur un enregistrement sélectionné.</value>
+  </data>
+  <data name="chipClick_SameWindow" xml:space="preserve">
+    <value>Ouvrir dans la même fenêtre</value>
+  </data>
+  <data name="chipClick_NewWindow" xml:space="preserve">
+    <value>Ouvrir dans une nouvelle fenêtre</value>
+  </data>
+  <data name="chipClick_Dialog" xml:space="preserve">
+    <value>Ouvrir dans une boîte de dialogue</value>
+  </data>
+  <data name="chipClick_Off" xml:space="preserve">
+    <value>Rien</value>
+  </data>
+  <data name="showIcon_Name" xml:space="preserve">
+    <value>Icônes de la table</value>
+  </data>
+  <data name="showIcon_Desc" xml:space="preserve">
+    <value>Mode Recherche uniquement. Afficher : les puces et les lignes de la liste affichent l’icône de la table, comme la recherche native. Masquer : aucune icône.</value>
+  </data>
+  <data name="showIcon_Show" xml:space="preserve">
+    <value>Afficher</value>
+  </data>
+  <data name="showIcon_Hide" xml:space="preserve">
+    <value>Masquer</value>
+  </data>
+  <data name="layout_Name" xml:space="preserve">
+    <value>Disposition</value>
+  </data>
+  <data name="layout_Desc" xml:space="preserve">
+    <value>Boutons radio et Boutons. Par défaut : les boutons radio un par ligne, les boutons côte à côte.</value>
+  </data>
+  <data name="layout_Default" xml:space="preserve">
+    <value>Par défaut</value>
+  </data>
+  <data name="layout_Vertical" xml:space="preserve">
+    <value>Un par ligne</value>
+  </data>
+  <data name="layout_Horizontal" xml:space="preserve">
+    <value>Côte à côte</value>
+  </data>
+  <data name="optionLimit_Name" xml:space="preserve">
+    <value>Limite d’options</value>
+  </data>
+  <data name="optionLimit_Desc" xml:space="preserve">
+    <value>Liste déroulante, Boutons radio et Boutons : nombre maximal d’enregistrements, de 1 à 200. Vide : 100. Les enregistrements au-delà de la limite sont accessibles avec Plus... quand il est affiché.</value>
+  </data>
+</root>
