@@ -8,7 +8,7 @@
     <Descriptions>
       <Description description="A lookup field control that holds several records across up to 20 lookup columns, shown as a lookup, a dropdown, radio buttons or buttons." languagecode="1033" />
     </Descriptions>
-    <Version>1.0.25.0</Version>
+    <Version>1.0.26.0</Version>
     <Managed>2</Managed>
     <Publisher>
       <UniqueName>KV</UniqueName>

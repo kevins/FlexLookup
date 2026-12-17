@@ -14,8 +14,8 @@ other lookup columns stay on the form in a hidden section.
 
 | Item | Value |
 | --- | --- |
-| Control | `KV.FlexLookup`, display name *FlexLookup*, version 1.0.25. Solution component `kv_KV.FlexLookup`; the control's files are stored as web resources under `cc_KV.FlexLookup/` |
-| Solution | `FlexLookup` (*FlexLookup*), version 1.0.25.0, as a managed package (`FlexLookup_managed.zip`) and an unmanaged one (`FlexLookup_unmanaged.zip`). See [Download](#download) |
+| Control | `KV.FlexLookup`, display name *FlexLookup*, version 1.0.26. Solution component `kv_KV.FlexLookup`; the control's files are stored as web resources under `cc_KV.FlexLookup/` |
+| Solution | `FlexLookup` (*FlexLookup*), version 1.0.26.0, as a managed package (`FlexLookup_managed.zip`) and an unmanaged one (`FlexLookup_unmanaged.zip`). See [Download](#download) |
 | Publisher | `KV`, prefix `kv`, choice value prefix 72720 |
 | Display modes | *Lookup* (the default), *Dropdown*, *Radio buttons* and *Buttons*. See [Display modes](#display-modes) |
 | Languages | English and French: the field's texts follow the user's language, and other languages get English |
@@ -1084,10 +1084,10 @@ The FlexLookup package holds only the control, so importing a newer one changes 
 
 **The same-version rule.** Importing a package with the same version as the installed one doesn't replace the
 control's files: the old ones stay. Each package you import must have a higher version. The solution's version follows
-the control's: control 1.0.25 is solution 1.0.25.0. To import a build of your own, raise the version first:
+the control's: control 1.0.26 is solution 1.0.26.0. To import a build of your own, raise the version first:
 
 ```
-npm version 1.0.25 --no-git-tag-version
+npm version 1.0.26 --no-git-tag-version
 python scripts/manifest.py
 node scripts/build.mjs
 ```
@@ -1278,7 +1278,7 @@ packages from NuGet. Run the commands from the repository's root:
 `scripts/build.mjs`:
 
 1. Stops when `node_modules` is missing: run `npm ci` first.
-2. Checks that the manifest and the solution carry the version of `package.json` (1.0.25 and 1.0.25.0). If not, it
+2. Checks that the manifest and the solution carry the version of `package.json` (1.0.26 and 1.0.26.0). If not, it
    asks you to run `python scripts/manifest.py`.
 3. Deletes `out`, `obj`, `solution/bin` and `solution/obj`, so nothing from an earlier build gets into the packages.
 4. Runs `dotnet build -c Release` in `solution/`, which builds the control in production mode and packs the solution,

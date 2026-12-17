@@ -1,6 +1,6 @@
 {
   "name": "flexlookup",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "description": "A lookup field control that holds several records across up to 20 lookup columns, shown as a lookup, a dropdown, radio buttons or buttons.",
   "license": "MIT",
   "private": true,

@@ -32,7 +32,7 @@ environment. Then go to the chapter you need:
   line marks lines left out.
 * *Italics* mark settings and their choices as the form designer shows them, for example *Display mode* = *Dropdown*.
   **Bold** marks buttons and menu items, for example **Publish all customizations**.
-* The guide describes version 1.0.25 of the control (solution version 1.0.25.0), publisher `KV`, prefix `kv`.
+* The guide describes version 1.0.26 of the control (solution version 1.0.26.0), publisher `KV`, prefix `kv`.
 * The guide also exists as a Word document with the same content: `docs/FlexLookup - Developer Guide.docx`.
 
 ## Contents
@@ -114,7 +114,7 @@ point to the same table; together the columns hold the selection (1.2).
 | --- | --- | --- |
 | **The control** `KV.FlexLookup` | Eight TypeScript modules compiled into one file, `bundle.js`, with a style sheet (3.6) and two resx files of setting texts (3.5) | `FlexLookup/` |
 | **The manifest** | The control's name, version, 56 properties and files (3.2) | `FlexLookup/ControlManifest.Input.xml`, written by `scripts/manifest.py` |
-| **The solution** `FlexLookup` | Version 1.0.25.0, publisher `KV`, prefix `kv`, as an unmanaged and a managed package. It holds the control as the component `kv_KV.FlexLookup`, whose files are stored as web resources under `cc_KV.FlexLookup/` | `solution/`, `scripts/build.mjs` |
+| **The solution** `FlexLookup` | Version 1.0.26.0, publisher `KV`, prefix `kv`, as an unmanaged and a managed package. It holds the control as the component `kv_KV.FlexLookup`, whose files are stored as web resources under `cc_KV.FlexLookup/` | `solution/`, `scripts/build.mjs` |
 
 Inside the control, a **controller** does the work and a **view** draws the field:
 
@@ -281,14 +281,14 @@ each change:
 Raise the version for every build you import. `package.json` holds it, and the rest is written from it:
 
 ```powershell
-npm version 1.0.25 --no-git-tag-version
+npm version 1.0.26 --no-git-tag-version
 python scripts/manifest.py
 node scripts/build.mjs
 ```
 
 * `npm version` writes the version into `package.json` and `package-lock.json`, without a Git commit or tag.
 * `scripts/manifest.py` copies it into the manifest's `<control>` and `<resx>` elements and into `<Version>` in
-  `solution/src/Other/Solution.xml`, with `.0` added (1.0.25.0). It stops on a version that isn't
+  `solution/src/Other/Solution.xml`, with `.0` added (1.0.26.0). It stops on a version that isn't
   `major.minor.patch`.
 * `scripts/build.mjs` refuses to build when the manifest or `Solution.xml` carries a version other than the one in
   `package.json`, and says "Run: python scripts/manifest.py".
@@ -321,7 +321,7 @@ table, run `python scripts/manifest.py` (it prints "56 properties"), and never e
 `FlexLookup/ControlManifest.Input.xml`, the `control` element:
 
 ```xml
-<control namespace="KV" constructor="FlexLookup" version="1.0.25" display-name-key="ControlName" description-key="ControlDescription" control-type="standard">
+<control namespace="KV" constructor="FlexLookup" version="1.0.26" display-name-key="ControlName" description-key="ControlDescription" control-type="standard">
 ```
 
 `namespace` and `constructor` make the name `KV.FlexLookup`: the class that `index.ts` exports has the name given in
@@ -349,8 +349,8 @@ position in the list, from 0, and forms store that value: add choices at the end
     <resources>
       <code path="index.ts" order="1" />
       <css path="css/flexlookup.css" order="1" />
-      <resx path="strings/FlexLookup.1033.resx" version="1.0.25" />
-      <resx path="strings/FlexLookup.1036.resx" version="1.0.25" />
+      <resx path="strings/FlexLookup.1033.resx" version="1.0.26" />
+      <resx path="strings/FlexLookup.1036.resx" version="1.0.26" />
     </resources>
 ```
 
@@ -571,7 +571,7 @@ repository are listed in [1.3](#13-repository-tour).
 | `settings.ts` | 161 | `readSettings`: the properties as one `Settings` object, and the setup mistakes found without a request | `data.ts` (`guid`, `tokensIn` and other helpers), `strings.ts` (types), `generated/ManifestTypes` |
 | `data.ts` | 659 | Every Dataverse request, the FetchXML it sends, the checks of a view, *FetchXML* and *Extra filter*, and the caches shared by the page | `strings.ts` (the `Detail` type); the `webAPI` and `utils` objects the controller passes in |
 | `view.ts` | 70 | The contract between the controller and a view: `Model`, `Actions`, `View` and three helpers | Types from `data.ts`, `settings.ts` and `strings.ts` |
-| `lookup.ts` | 1008 | `LookupView`: the Lookup mode | `view.ts`, `ui.ts`, `data.ts` (`matchRange`, `searchLength`, `needsRefining`), `strings.ts` (`ownPlaceholder`) |
+| `lookup.ts` | 1007 | `LookupView`: the Lookup mode | `view.ts`, `ui.ts`, `data.ts` (`matchRange`, `searchLength`, `needsRefining`), `strings.ts` (`ownPlaceholder`) |
 | `choice.ts` | 628 | `ChoiceView`: the Dropdown, Radio buttons and Buttons modes | `view.ts`, `ui.ts`, types from `data.ts` and `settings.ts` |
 | `ui.ts` | 235 | DOM helpers both views use: the element builder, icons, the theme, the list's layer and the watchers that keep it in place | Nothing |
 | `strings.ts` | 175 | The texts shown at run time, in English and French | Nothing |
@@ -1907,8 +1907,9 @@ the search box, or to the first chip.
 the switch, a link, its Space), and Escape closes the list (`escapes`).
 
 **Keys held down** act once: Enter on a button of the field (the box's `keydown`), and the Enter or Space that picked a
-row, whose repeats are swallowed until the key is released (`swallow`). A double-click on a chip acts once
-(`event.detail`).
+row, whose repeats are swallowed until the key is released (`swallow`). Every click of a chip's delete button removes
+a chip, however fast. A double-click on a chip's name opens it once, and a fast second click that lands on the next
+chip's name opens nothing (`event.detail`).
 
 **Dropdown** (`dropdownKey`). The focus stays on the field, and `aria-activedescendant` points at the highlighted
 option. A held Enter or Space acts once.
@@ -1933,7 +1934,7 @@ Space toggles. A held Enter acts once (`pressOnce`).
 **Tab in an open list.** While the Lookup list is open, Tab and Shift+Tab go round the field and the list. The list
 comes right after the box (`open`), so the browser's own Tab goes from the field into it; `loop` closes the circle.
 
-`FlexLookup/lookup.ts`, `loop` (about lines 482–489):
+`FlexLookup/lookup.ts`, `loop` (about lines 481–488):
 
 ```ts
 private loop(event: KeyboardEvent): void {
@@ -2215,7 +2216,7 @@ Check the packages that `node scripts/build.mjs` makes, not a development build:
 | File | What it holds |
 | --- | --- |
 | `solution/solution.cdsproj` | The MSBuild project of the solution (`Microsoft.PowerApps.MSBuild.Solution`). It packs `solution/src`; `SolutionPackageType` `Both` makes an unmanaged and a managed package from the same sources, and the `ProjectReference` to `..\FlexLookup.pcfproj` adds the control |
-| `solution/src/Other/Solution.xml` | The unique name `FlexLookup`, its display name and description, `<Version>1.0.25.0</Version>` (written by `manifest.py`), and the publisher `KV` with the prefix `kv` and the choice value prefix 72720. `RootComponents` is empty: the build adds the code component `kv_KV.FlexLookup` (type 66) from the project reference |
+| `solution/src/Other/Solution.xml` | The unique name `FlexLookup`, its display name and description, `<Version>1.0.26.0</Version>` (written by `manifest.py`), and the publisher `KV` with the prefix `kv` and the choice value prefix 72720. `RootComponents` is empty: the build adds the code component `kv_KV.FlexLookup` (type 66) from the project reference |
 | `solution/src/Other/Customizations.xml`, `Relationships.xml` | Empty lists, apart from language 1033 in `Customizations.xml` |
 | `FlexLookup.pcfproj` | The control project (`Microsoft.PowerApps.MSBuild.Pcf`), with its output in `out/controls` |
 
@@ -2300,7 +2301,7 @@ fixes at 10 (`recentMax`).
 
    `whole` rounds the number and keeps it between 1 and 20; a blank setting gives 10. `Settings.key` holds every
    setting, so a change of this one gives the field a new view ([4.3](#43-settingsts-reading-the-settings)).
-4. **Use it.** In `FlexLookup/lookup.ts`, `showRecents` (about line 453), use the setting in place of `recentMax`, and
+4. **Use it.** In `FlexLookup/lookup.ts`, `showRecents` (about line 452), use the setting in place of `recentMax`, and
    delete the constant (new code):
 
    ```ts
@@ -2608,7 +2609,7 @@ before the first `GetRecentItems`. With *Table icons* = *Show*, it loads the tab
 | **resx** | A resource file of texts in one language: here the settings' names and descriptions, `FlexLookup.1033.resx` and `FlexLookup.1036.resx` |
 | **Same-version rule** | Importing a package with the installed version doesn't replace the control's files ([2.6](#26-the-same-version-rule)) |
 | **Settings key** | `Settings.key`: every setting as JSON; when it changes, the controller gives the field a new view |
-| **Solution** | The package Dataverse moves customizations in: here `FlexLookup`, version 1.0.25.0 |
+| **Solution** | The package Dataverse moves customizations in: here `FlexLookup`, version 1.0.26.0 |
 | **Tabster** | The keyboard library of the form page. It handles Tab before other code ([6.3](#63-focus-and-the-forms-keyboard-library)) |
 | **Token** | `{value1}` to `{value3}`, `{currentuser}` and `{recordid}` in *FetchXML*, replaced by values before each request |
 | **Type group** | A set of column types one property accepts: `values` (17 types) and `text` (3) |

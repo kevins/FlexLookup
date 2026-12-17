@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest>
-  <control namespace="KV" constructor="FlexLookup" version="1.0.25" display-name-key="ControlName" description-key="ControlDescription" control-type="standard">
+  <control namespace="KV" constructor="FlexLookup" version="1.0.26" display-name-key="ControlName" description-key="ControlDescription" control-type="standard">
     <type-group name="values"><type>Lookup.Simple</type><type>OptionSet</type><type>MultiSelectOptionSet</type><type>TwoOptions</type><type>SingleLine.Text</type><type>SingleLine.Email</type><type>SingleLine.Phone</type><type>SingleLine.URL</type><type>SingleLine.Ticker</type><type>SingleLine.TextArea</type><type>Multiple</type><type>Whole.None</type><type>Decimal</type><type>FP</type><type>Currency</type><type>DateAndTime.DateOnly</type><type>DateAndTime.DateAndTime</type></type-group>
     <type-group name="text"><type>SingleLine.Text</type><type>SingleLine.TextArea</type><type>Multiple</type></type-group>
     <property name="lookup1" display-name-key="lookup1_Name" description-key="lookup1_Desc" of-type="Lookup.Simple" usage="bound" required="true" />
@@ -130,8 +130,8 @@
     <resources>
       <code path="index.ts" order="1" />
       <css path="css/flexlookup.css" order="1" />
-      <resx path="strings/FlexLookup.1033.resx" version="1.0.25" />
-      <resx path="strings/FlexLookup.1036.resx" version="1.0.25" />
+      <resx path="strings/FlexLookup.1033.resx" version="1.0.26" />
+      <resx path="strings/FlexLookup.1036.resx" version="1.0.26" />
     </resources>
     <feature-usage>
       <uses-feature name="Utility" required="true" />

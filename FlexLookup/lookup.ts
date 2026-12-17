@@ -311,10 +311,9 @@ export class LookupView implements View {
             if (target.isConnected && !this.typedTerm()) this.start();
         });
         this.chips.addEventListener("click", event => {
-            if (event.detail > 1) return;
             const target = event.target as Element, remove = target.closest<HTMLElement>(".flx-chip-del"), link = target.closest<HTMLElement>(".flx-chip-link");
             if (remove) this.remove(this.at(remove));
-            else if (link) this.openChip(this.at(link), event);
+            else if (link && event.detail < 2) this.openChip(this.at(link), event);
         });
         this.chips.addEventListener("auxclick", event => {
             const link = (event.target as Element).closest<HTMLElement>(".flx-chip-link");
